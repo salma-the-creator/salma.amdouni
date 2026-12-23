@@ -180,10 +180,6 @@ h1{bottom:122px}
 #ab-txt p{margin-top:auto;text-align:right}
 #ab-clip{position:absolute;z-index:2;left:75%;top:-3.5%;width:9.5%;overflow:visible}
 #about .sample{text-align:center;position:relative;z-index:2;margin-inline:auto}
-#ab-stage.nophoto{aspect-ratio:1.42}
-#ab-stage.nophoto #ab-note{left:26.5%}
-@media(max-width:700px){#ab-stage.nophoto{aspect-ratio:.9}
-#ab-stage.nophoto #ab-note{left:12%}}
 .ab-quote{position:relative;z-index:2;max-width:30ch;margin:clamp(28px,4vw,48px) auto 0;text-align:center}
 .ab-quote p{max-width:none;font:800 clamp(28px,3.6vw,46px)/1.05 Archivo,"Arial Narrow",sans-serif;font-stretch:70%;letter-spacing:-.01em}
 .ab-quote cite{display:block;margin-top:14px;font:500 14px/1.2 "JetBrains Mono",ui-monospace,Consolas,monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
