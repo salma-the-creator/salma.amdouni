@@ -22,7 +22,7 @@ window.CONTENT = {
       "Learning Power BI & R"
     ],
     "end": "keep growing...",
-    "caption": "your photo goes here",
+    "caption": "",
     "photo": "",
     "bw": true
   },
