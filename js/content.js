@@ -23,7 +23,7 @@ window.CONTENT = {
     ],
     "end": "keep growing...",
     "caption": "",
-    "photo": "",
+    "photo": "images/about.jpg",
     "bw": true
   },
   "projects": [
