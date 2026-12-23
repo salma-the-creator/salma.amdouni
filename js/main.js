@@ -105,7 +105,7 @@ const draw=()=>{for(const e of document.querySelectorAll('[data-t]')){const v=at
  $('rcs').innerHTML=C.receipts.map((x,i)=>`<article class="rc" style="--r:${[-1.8,1.2,-.6,2][i%4]}deg"><h3>${esc(x.title)}</h3><b>${esc(x.event)}</b><p>${esc(x.text)}</p>${x.built?`<p>${esc(C.labels.built)} <strong>${esc(x.built)}</strong></p>`:''}<i></i></article>`).join('');
  $('svs').innerHTML=C.services.map(x=>`<article class="sv"><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>${x.proof?`<p><b>${esc(C.labels.proof)}</b><br>${esc(x.proof)}</p>`:''}</article>`).join('');
  $('soc').innerHTML=C.socials.map(x=>`<li><b>${esc(x.name)}</b> ${ln(x.link,x.text)}</li>`).join('');$('mt').href='mailto:'+C.email;
- const ph=C.about.photo||'';if(isPic(ph)){$('ph').src=ph;$('ph').alt='Photo of '+C.name}else $('ph').src=PH;$('ph').style.filter=C.about.bw?'grayscale(1) contrast(1.08)':'';
+ const ph=C.about.photo||'',has=isPic(ph);$('ab-photo').hidden=!has;$('ab-stage').classList.toggle('nophoto',!has);if(has){$('ph').src=ph;$('ph').alt='Photo of '+C.name}$('ph').style.filter=C.about.bw?'grayscale(1) contrast(1.08)':'';
  $('em').textContent=C.email;$('em').href='mailto:'+C.email};
 draw();document.title=C.handle||(C.name+', '+C.role);
 const size=()=>{const h=document.querySelector('.hero').clientHeight;L0=Math.max(56,h*(innerWidth<=640?.11:.2));fit()};
